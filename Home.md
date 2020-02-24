@@ -10,7 +10,7 @@ example T: 11 I: 1 , 2, 3, 4, 5, 6,7 possible answers M: 5,6 S:11 M: 4, 7 S: 11
 T = sum
 I = Array
 
-Captured Use Case Special Scenarios :
+Captured Use Cases Special Scenarios:
 1. If I is empty then no subset: Example T=?, I={}
 2. If I size == 1, I contains 1 item and I[0] = T then there is a subset of one item: Example T = 2, I={2)
 3. If I contains a subset of 1 element eq to T then this one item is the subset to return: Example T = 2, I = {1,2,3}
